@@ -21,7 +21,7 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --font-display: "Orbitron", "Manrope", system-ui, sans-serif;
   --font-body: "Manrope", "IBM Plex Sans Thai", system-ui, sans-serif;
-  --vantage-teal: #2ec4b6;
+  --rocketnest-teal: #009dfe;
   color-scheme: dark;
 }
 [data-theme="light"] {
@@ -576,15 +576,15 @@ section { padding: 3.5rem 0; }
 .footer-demo {
   font-size: 0.82rem; color: var(--muted); margin: 0;
 }
-.vantage-attr {
+.rocketnest-attr {
   display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem;
   padding: 0.9rem 1rem; border-radius: 14px;
   background: var(--glass); border: 1px solid var(--glass-border);
   backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
 }
-.vantage-attr img { height: 28px; width: auto; }
-.vantage-attr span { font-size: 0.8rem; color: var(--muted); }
-.vantage-attr strong { color: var(--vantage-teal); }
+.rocketnest-attr img { height: 28px; width: auto; }
+.rocketnest-attr span { font-size: 0.8rem; color: var(--muted); }
+.rocketnest-attr strong { color: var(--rocketnest-teal); }
 
 .sticky-bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
@@ -865,7 +865,7 @@ html[lang="th"] .mobile-nav__link {
   .trust-pill, .hero-float, .glass, .glass-card,
   .track-card, .kart-card, .feature-card, .faq-item,
   .contact-card, .book-band, .why-card, .cta-strip,
-  .vantage-attr, .sticky-bar, .mobile-nav, .menu-scrim, .eyebrow {
+  .rocketnest-attr, .sticky-bar, .mobile-nav, .menu-scrim, .eyebrow {
     backdrop-filter: blur(8px) saturate(1.15);
     -webkit-backdrop-filter: blur(8px) saturate(1.15);
   }
